@@ -1,0 +1,46 @@
+GA6 — The Chart Without a CSV
+
+Extraction method: Interactive date-button selection.
+
+Reproducible agent instructions:
+
+1. Launch a browser using an authorized authenticated GA6 session.
+
+2. Navigate to the GA6 assignment page and locate the question titled "The chart without a CSV".
+
+3. Check whether the question is open. If closed, check its availability every 30 seconds until it opens or the deadline passes.
+
+4. Click "Open your chart" and wait for the interactive Daily Revenue chart to load.
+
+5. Extract the assignment ID displayed above the chart.
+
+6. Identify all available date-selection buttons, from D01 through D12.
+
+7. Iterate through each date button in sequential order.
+
+8. Click the corresponding button and wait for the revenue display below the chart to update.
+
+9. Read the exact numerical revenue displayed for the selected date. Do not estimate values using the chart's axis or plotted coordinates.
+
+10. Convert the displayed revenue into a whole-dollar integer and store it against the corresponding date code.
+
+11. Repeat the process until all 12 date codes have been collected.
+
+12. Validate that every date code from D01 through D12 appears exactly once and that every revenue value is an integer.
+
+13. Generate report.json containing the assignment ID and the complete date-to-revenue mapping.
+
+14. Publish report.json, README.md and extract.txt in a public GitHub repository.
+
+15. Obtain the commit-specific permalink to report.json and submit it through the GA6 submission field.
+
+16. Check the recorded score. If necessary, repeat the extraction and correct any discrepancies before the deadline.
+
+Security precautions:
+
+- Do not publish authentication tokens, cookies, signed URLs or student email addresses.
+- Use exact displayed revenue values rather than rounded graphical estimates.
+
+Execution note:
+
+The submitted values were collected manually using the chart's interactive date buttons. The instructions above describe how an autonomous browser agent can reproduce the same extraction procedure.
